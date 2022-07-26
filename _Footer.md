@@ -1,2 +1,2 @@
-**A Netflix Original Production**  
-[Tech Blog](http://techblog.netflix.com) | [Twitter @NetflixOSS](https://twitter.com/#!/NetflixOSS) | [Twitter @HystrixOSS](https://twitter.com/#!/HystrixOSS) | [Jobs](http://jobs.netflix.com)
+**[Ishango.ai](https://ishango.ai/)**  
+[Oliver Angelil](https://github.com/oliverangelil) | [Ricardo Segundo](https://github.com/RicSegundo) 
