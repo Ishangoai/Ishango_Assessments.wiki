@@ -13,8 +13,8 @@ Install Docker for Desktop: https://docs.docker.com/get-docker/
   * run docker run hello-world as non-root again (should work now)
 
 ## Using Docker 
-* Create a dockerfile. Each image should have its own dockerfile specifying build definition to create the image. See example here for our Coderbyte project:  
-* Create a docker-compose.yml file. These are commands that could be typed into the command-line directly, but placing them into a file is more readable. See example here for our Coderbyte project:  
+* Create a dockerfile. Each image should have its own dockerfile specifying build definition to create the image. See example here for our Coderbyte project: https://github.com/RicSegundo/Coderbyte_Ishango/blob/development/dockerfile
+* Create a docker-compose.yml file. These are commands that could be typed into the command-line directly, but placing them into a file is more readable. See example here for our Coderbyte project: https://github.com/RicSegundo/Coderbyte_Ishango/blob/development/dockerfile
 * Build the image and run it: docker-compose up -d app
 * List all docker containers: docker ps (or docker container ls)
 * Remove an image: docker rmi -f <image_id>
