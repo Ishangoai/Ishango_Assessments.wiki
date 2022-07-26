@@ -12,4 +12,4 @@ Credentials for service user are stored in a `JSON` file. In order to pass as en
   * `b64 = os.environ['SHEETS_API_CREDENTIALS_B64']`
   * `decodedBytes = base64.b64decode(b64[1:-1])`
   * `decodedStr = decodedBytes.decode("ascii")`
-  * `json_str=json.loads(decodedStr)`
+  * `json_str = json.loads(decodedStr)`
