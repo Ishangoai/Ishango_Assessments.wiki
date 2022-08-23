@@ -1,6 +1,17 @@
 ### Tip13
 design the pattern of the code in plantuml/mermaid first, and then code it up
 
+### Tip9
+Break down the GoogleSheets class into multiple ones
+One object should serve 1 and only 1 purpose
+
+### Tip12
+import modules. Don't do `import as T`, `import as D`
+
+### Tip11
+type-hinting. The way we're doing it is incompatible with 3.7. 
+rather import from Typing. 
+
 ### Tip1 
 add versions `>=` (never equal) on the config files to avoid dependencies conflict. Good to have flexibility.
 
@@ -11,8 +22,6 @@ CC created a class that can do that (implements open and closed methods)
 ### Tip2
 named tuple for DB schema, call on the enum schema, pass/call it as_dict when needed. Create single object. Everything inside enumerators has to be immutable. 
 
-
-
 ### Tip7
 try using the docker composer instead of docker.
 Figure out why we failed at the time and resorted to docker only
@@ -21,20 +30,9 @@ Figure out why we failed at the time and resorted to docker only
 check why the crontab file and the entrypoint.sh exist
 Although it works, Christoph says it is very incorrect and we should find out the correct way
 
-### Tip9
-Break down the GoogleSheets class into multiple ones
-One object should serve 1 and only 1 purpose
-
 ### Tip10
 Convert all Free Text into class variables at the start of each class before the init method
 He put some examples in the files
-
-### Tip11
-type-hinting. They way we're doing it is incompatible with 3.7. 
-rather import from Typing. 
-
-### Tip12
-import modules. Don't do `import as T`, `import as D`
 
 ### Tip6
 for the logging, use the logger suggested by Christophe
