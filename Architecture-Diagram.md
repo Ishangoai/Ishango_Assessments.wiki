@@ -3,11 +3,11 @@ classDiagram
 LoginToCoderbyte <|-- RetrieveAndPreprocess
 class LoginToCoderbyte{
   +String This section is for class attributes. Are there any?
-  +login() session (maybe this doesn't need to be a method - it could just connect when instantiated?)
+  -login() session (maybe this doesn't need to be a method - it could just connect when instantiated?)
         
     }
 class RetrieveAndPreprocess{
-  +retrieve_and_union(session, assessments) dataframe
+  -retrieve_and_union(session, assessments) dataframe
   +preprocess_results(dataframe, col_types) dataframe
 }
 DBConnect <|-- SaveToDB
