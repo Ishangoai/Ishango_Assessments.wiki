@@ -1,6 +1,6 @@
 https://en.wikipedia.org/wiki/SOLID
 
-Aim for high cohesion (functions in a class to be performing tasks that are related to each other) and low coupling (classes should not depend too much on each other) using the single-responsibility principle.
+Aim for high cohesion (functions in a class to be performing tasks that are related to each other) and low coupling (classes should not depend too much on each other) using the [single-responsibility-principle](https://betterprogramming.pub/the-single-responsibility-principle-explained-in-python-622e2d996d86).
 
 <img width="683" alt="image" src="https://user-images.githubusercontent.com/15682787/186341263-5965217d-ade5-486d-9276-6f59b6e0db57.png">
 
